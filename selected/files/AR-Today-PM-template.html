@@ -41,31 +41,32 @@
 
     /* ---------------------------------------------------------------
        AUTO REMARKETING TODAY
-       DARK MASTHEAD. The plate behind the flag is dark and the mark is the
-       reversed white one, so the top of the email is one solid colour. The
-       flag is ONE image: the full Auto Remarketing wordmark with Today in
-       orange right beside it on the same baseline (CMG, 2026-11-09: full
-       title, not initials; bigger, bolder, no gap across the page). It fills
-       the content width and scales down on phones. Its alt text carries the
+       BRAND (Beth Harris, CMG art director, 2026-11-30): a white masthead
+       holding ONE image, the black Auto Remarketing wordmark with TODAY in
+       orange beside it, upper case, in a compressed gothic, on the same
+       baseline. The AR blue is #1f4193, updated to sit beside the new Auto
+       Lending green; it starts at the date strip. The image fills the
+       content width and scales down on phones; its alt text carries the
        title when images are off.
        NOTE: logos/AR-Today-PM-masthead.png must be hosted on autoremarketing.com
        and its src swapped to that URL before a send.
-       THEME: BLUE. Every chrome surface - bar, flag rule, section chips,
-       Editor's Picks, buttons, promo and footer - sits in one navy family.
-       Orange appears only as an accent: kickers, CTAs and the Picks rule.
+       THEME: AR BLUE. Every chrome surface - bar, date strip, section chips,
+       Editor's Picks, buttons, promo and footer - sits in one blue family:
+       #1f4193 and a deep #142a5e. Orange appears only as an accent:
+       TODAY, kickers, CTAs and the Picks rule.
 
        Carried over from the print magazine (September 2026 issue):
-       - the navy "LATEST NEWS" chip, used here to label each story
-         with the section it came from, so the read stays continuous
-         instead of breaking into channel blocks
+       - the "LATEST NEWS" chip, used here to label each story with the
+         section it came from, so the read stays continuous instead of
+         breaking into channel blocks
        - serif headlines with a bold italic deck on the lead
-       - the black banner strip used for the issue badge, reused for
-         the one callout block (Editor's Picks)
+       - the banner strip used for the issue badge, reused for the one
+         callout block (Editor's Picks)
        - byline set small and bold under the headline
 
-       Ads: AD 1 = 728x90 leaderboard. AD 2-7 = text ad with logo.
-       Palette: ink #0f1419, navy #194568, chip #336178 (sampled from
-       the print chip), orange #f57c29, panel #e9ebed.
+       Ads: AD 1 = leaderboard. AD 2-7 = text ad with logo or banner.
+       Palette: ink #0f1419, blue #1f4193, deep #142a5e, orange #f57c29,
+       panel #e9ebed.
        --------------------------------------------------------------- */
     html,body{margin:0!important;padding:0!important;height:100%!important;width:100%!important}
     *{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}
@@ -114,7 +115,7 @@
 <!-- =============================================
      1. UTILITY BAR
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#0d2b45;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#142a5e;">
   <tr>
     <td class="mp" style="padding:9px 24px;font-family:'Open Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;color:#8d99a5;text-align:center;letter-spacing:0.4px;">
       <a href="{{VIEW_IN_BROWSER_URL}}" style="color:#c3cdd7;text-decoration:none;">View in browser</a>
@@ -130,17 +131,17 @@
 <!-- =============================================
      2. FLAG
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#0d2b45;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#ffffff;">
   <tr><td style="height:5px;line-height:5px;font-size:0;">&nbsp;</td></tr>
 </table>
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#0d2b45;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#ffffff;">
   <tr>
-    <td class="mp" style="padding:18px 24px 18px 24px;">
-      <a href="https://www.autoremarketing.com/" target="_blank"><img src="logos/AR-Today-PM-masthead.png" width="601" height="93" alt="Auto Remarketing Today PM" class="flag-lockup" style="width:100%;max-width:601px;height:auto;display:block;border:0;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:30px;line-height:40px;font-weight:700;color:#ffffff;"></a>
+    <td class="mp" style="padding:16px 24px 18px 24px;">
+      <a href="https://www.autoremarketing.com/" target="_blank"><img src="logos/AR-Today-PM-masthead.png" width="601" height="105" alt="Auto Remarketing Today PM" class="flag-lockup" style="width:100%;max-width:601px;height:auto;display:block;border:0;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:30px;line-height:40px;font-weight:700;color:#231f20;"></a>
     </td>
   </tr>
 </table>
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#194568;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#1f4193;">
   <tr>
     <td class="mp" style="padding:9px 24px;">
       <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
@@ -188,7 +189,7 @@
     <td class="mp" style="padding:24px 24px 0 24px;">
       <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="left">
         <tr>
-          <td style="background-color:#336178;padding:5px 10px 4px 10px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:11px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:#ffffff;">{{LEAD_CAT}}</td>
+          <td style="background-color:#1f4193;padding:5px 10px 4px 10px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:11px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:#ffffff;">{{LEAD_CAT}}</td>
         </tr>
       </table>
     </td>
@@ -219,7 +220,7 @@
   </tr>{{/LEAD_BODY}}
   <tr>
     <td class="mp" style="padding:14px 24px 26px 24px;">
-      <a href="{{LEAD_URL}}" style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#194568;text-decoration:none;border-bottom:2px solid #f57c29;padding-bottom:2px;">Read more</a>
+      <a href="{{LEAD_URL}}" style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#1f4193;text-decoration:none;border-bottom:2px solid #f57c29;padding-bottom:2px;">Read more</a>
     </td>
   </tr>
 </table>
@@ -229,7 +230,7 @@
      Logo 200x112 supplied, renders 92x52 desktop / 76px mobile.
      Headline up to ~55 characters, body up to ~165.
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #0d2b45;border-bottom:1px solid #d4d9de;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #142a5e;border-bottom:1px solid #d4d9de;">
   <tr>
     <td class="mp" style="padding:9px 24px 0 24px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#8a949e;">Sponsored</td>
   </tr>
@@ -262,7 +263,7 @@
     <td class="mp" style="padding:24px 24px 0 24px;">
       <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="left">
         <tr>
-          <td style="background-color:#336178;padding:5px 10px 4px 10px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:11px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:#ffffff;">{{CAT}}</td>
+          <td style="background-color:#1f4193;padding:5px 10px 4px 10px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:11px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:#ffffff;">{{CAT}}</td>
         </tr>
       </table>
     </td>
@@ -290,7 +291,7 @@
   </tr>
   <tr>
     <td class="mp" style="padding:14px 24px 26px 24px;">
-      <a href="{{URL}}" style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#194568;text-decoration:none;border-bottom:2px solid #f57c29;padding-bottom:2px;">Read more</a>
+      <a href="{{URL}}" style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#1f4193;text-decoration:none;border-bottom:2px solid #f57c29;padding-bottom:2px;">Read more</a>
     </td>
   </tr>
 </table>
@@ -301,7 +302,7 @@
      650x80 desktop / 375x62 phone - the same slot as the top banner,
      so one pair of files runs in either position.
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #0d2b45;border-bottom:1px solid #d4d9de;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #142a5e;border-bottom:1px solid #d4d9de;">
   <tr>
     <td style="padding:16px 0 26px 0;font-size:0;line-height:0;">
       <a href="{{url}}" target="_blank" style="text-decoration:none;display:block;">
@@ -350,7 +351,7 @@
      Logo 200x112 supplied, renders 92x52 desktop / 76px mobile.
      Headline up to ~55 characters, body up to ~165.
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #0d2b45;border-bottom:1px solid #d4d9de;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #142a5e;border-bottom:1px solid #d4d9de;">
   <tr>
     <td class="mp" style="padding:9px 24px 0 24px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#8a949e;">Sponsored</td>
   </tr>
@@ -379,7 +380,7 @@
      B. EDITOR'S PICKS
      The black banner strip is the print issue-badge device.
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#0d2b45;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#142a5e;">
   <tr>
     <td class="mp" style="padding:22px 24px 0 24px;text-align:center;">
       <span style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:26px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#ffffff;">Editor&rsquo;s Picks</span>
@@ -402,7 +403,7 @@
               <img src="{{IMG}}" class="pick-img" width="186" alt="" style="width:100%;max-width:186px;height:auto;display:block;">
               <span style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:11px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:#f9a86b;display:block;padding-top:10px;">{{CAT}}</span>
               <span style="font-family:'Noto Serif',Georgia,'Times New Roman',serif;font-size:16px;font-weight:700;color:#ffffff;line-height:23px;display:block;padding-top:5px;">{{HEAD}}</span>
-              <span style="font-family:'Open Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;color:#9fb9ce;line-height:20px;display:block;padding-top:6px;">{{BODY}}</span>
+              <span style="font-family:'Open Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;color:#aebbe2;line-height:20px;display:block;padding-top:6px;">{{BODY}}</span>
             </a>
           </td></tr>
         </table>
@@ -418,7 +419,7 @@
      Logo 200x112 supplied, renders 92x52 desktop / 76px mobile.
      Headline up to ~55 characters, body up to ~165.
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #0d2b45;border-bottom:1px solid #d4d9de;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #142a5e;border-bottom:1px solid #d4d9de;">
   <tr>
     <td class="mp" style="padding:9px 24px 0 24px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#8a949e;">Sponsored</td>
   </tr>
@@ -476,7 +477,7 @@
      Logo 200x112 supplied, renders 92x52 desktop / 76px mobile.
      Headline up to ~55 characters, body up to ~165.
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #0d2b45;border-bottom:1px solid #d4d9de;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#fdf4ec;border-top:3px solid #142a5e;border-bottom:1px solid #d4d9de;">
   <tr>
     <td class="mp" style="padding:9px 24px 0 24px;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#8a949e;">Sponsored</td>
   </tr>
@@ -504,7 +505,7 @@
 <!-- =============================================
      7. USED CAR WEEK PROMO (house)
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#194568;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#1f4193;">
   <!-- UCW logo sits on a white plate: the wordmark is mid-blue and drops out
        against the navy panel. -->
   <tr>
@@ -528,7 +529,7 @@
   <tr>
     <td class="mp" style="padding:4px 24px 0 24px;text-align:center;">
       <span style="font-family:'Noto Serif',Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:#ffffff;line-height:32px;display:block;">{{head}}</span>
-      <span style="font-family:'Open Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;color:#aecde6;line-height:23px;display:block;padding-top:10px;">{{body}}</span>
+      <span style="font-family:'Open Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;color:#d3dbf3;line-height:23px;display:block;padding-top:10px;">{{body}}</span>
     </td>
   </tr>
   <tr>
@@ -553,7 +554,7 @@
      passes on the way out. {{FORWARD_URL}} is the ESP's forward-to-a-friend
      token; {{ISSUE_URL}} is the public web version of this edition.
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#f4f6f8;border-top:3px solid #0d2b45;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#f4f6f8;border-top:3px solid #142a5e;">
   <tr>
     <td class="mp" style="padding:24px 24px 0 24px;text-align:center;">
       <span style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:2.4px;text-transform:uppercase;color:#f57c29;">Share this newsletter</span>
@@ -568,12 +569,12 @@
   <tr>
     <td class="mp" style="padding:18px 24px 26px 24px;text-align:center;">
       <!--[if mso]>
-      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{FORWARD_URL}}" style="height:42px;v-text-anchor:middle;width:250px;" arcsize="0%" strokecolor="#0d2b45" fillcolor="#0d2b45">
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{FORWARD_URL}}" style="height:42px;v-text-anchor:middle;width:250px;" arcsize="0%" strokecolor="#142a5e" fillcolor="#142a5e">
         <w:anchorlock/><center style="color:#ffffff;font-family:Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:1.5px;">FORWARD THIS EDITION</center>
       </v:roundrect>
       <![endif]-->
       <!--[if !mso]><!-->
-      <a href="{{FORWARD_URL}}" style="display:inline-block;background-color:#0d2b45;color:#ffffff;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:14px;font-weight:600;line-height:42px;text-align:center;text-decoration:none;padding:0 30px;letter-spacing:2px;text-transform:uppercase;">Forward this edition &#8250;</a>
+      <a href="{{FORWARD_URL}}" style="display:inline-block;background-color:#142a5e;color:#ffffff;font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:14px;font-weight:600;line-height:42px;text-align:center;text-decoration:none;padding:0 30px;letter-spacing:2px;text-transform:uppercase;">Forward this edition &#8250;</a>
       <!--<![endif]-->
     </td>
   </tr>
@@ -583,7 +584,7 @@
 <!-- =============================================
      9. FOOTER
      ============================================= -->
-<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#0d2b45;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#142a5e;">
   <tr>
     <td class="mp" style="padding:24px 24px 0 24px;text-align:center;">
       <span style="font-family:'Oswald','Arial Narrow',Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#ffffff;">Auto Remarketing</span>
@@ -614,7 +615,7 @@
     <td class="mp" style="padding:18px 24px 0 24px;text-align:center;font-family:'Open Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:22px;color:#8d99a5;">
       <a href="https://www.autoremarketing.com/arcanada" style="color:#c3cdd7;text-decoration:none;">AR Canada</a>
       <span style="color:#3d4852;">&nbsp;|&nbsp;</span>
-      <a href="https://www.autoremarketing.com/subprime" style="color:#c3cdd7;text-decoration:none;">SubPrime</a>
+      <a href="https://www.autoremarketing.com/subprime" style="color:#c3cdd7;text-decoration:none;">Auto Lending</a>
       <span style="color:#3d4852;">&nbsp;|&nbsp;</span>
       <a href="https://www.autoremarketing.com/bhph" style="color:#c3cdd7;text-decoration:none;">BHPH Report</a>
       <span style="color:#3d4852;">&nbsp;|&nbsp;</span>
@@ -633,7 +634,7 @@
     </td>
   </tr>
   <tr>
-    <td class="mp" style="padding:18px 24px 0 24px;"><div style="height:1px;background-color:#2a4a66;font-size:0;line-height:0;">&nbsp;</div></td>
+    <td class="mp" style="padding:18px 24px 0 24px;"><div style="height:1px;background-color:#2a4a8f;font-size:0;line-height:0;">&nbsp;</div></td>
   </tr>
   <tr>
     <td class="mp" style="padding:16px 24px 0 24px;text-align:center;font-family:'Open Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;line-height:18px;color:#75818d;">
