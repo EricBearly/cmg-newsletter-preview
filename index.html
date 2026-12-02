@@ -7,7 +7,7 @@
 <style>
   :root{
     --bg:#eceef1; --panel:#ffffff; --ink:#0f1419; --muted:#55616d;
-    --navy:#194568; --deep:#0d2b45; --orange:#f57c29; --rule:#d4d9de;
+    --navy:#1f4193; --deep:#142a5e; --orange:#f57c29; --rule:#d4d9de;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -27,7 +27,7 @@
   header h1{font-family:'Oswald',Arial,sans-serif;font-size:clamp(19px,4.2vw,26px);font-weight:700;
     letter-spacing:2px;text-transform:uppercase;margin:0;color:#fff;line-height:1.1}
   header p{margin:5px 0 0;font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;
-    color:#9fb6c9;font-weight:600}
+    color:#c5d0ee;font-weight:600}
   .bar{height:4px;background:var(--orange);margin-bottom:22px}
 
   h2{font-family:'Oswald',Arial,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:2.2px;
@@ -97,7 +97,7 @@
 
 <header><div class="in">
   <h1>Newsletter Redesign</h1>
-  <p>Cherokee Media Group &middot; October 2026</p>
+  <p>Cherokee Media Group &middot; December 2026</p>
 </div></header>
 <div class="bar"></div>
 
@@ -126,34 +126,37 @@
 const GROUPS = [
   ["The newsletters — view live, download the PDF", [
     ["theme-blue-darkflag.html", "AR-Today-newsletter.pdf", "Auto Remarketing Today",
-     "Blue, dark masthead. Opens at desktop width; switch to mobile in the toolbar.",
+     "New CMG brand (Nov. 30): AR blue, white wordmark with TODAY in orange. Opens at desktop width; switch to mobile in the toolbar.",
      "3.6 MB", "html", "pdf/AR-Today-newsletter.pdf"],
     ["ar-today-pm.html", "AR-Today-PM-newsletter.pdf", "Auto Remarketing Today PM",
      "Afternoon edition: two new stories, then Earlier Today, Editor’s Picks and Latest Podcasts, an ad between each.",
      "2.7 MB", "html", "pdf/AR-Today-PM-newsletter.pdf"],
-    ["sp-blue-darkflag.html", "SubPrime-newsletter.pdf", "SubPrime News Update",
-     "Blue, dark flag. Monday, Wednesday and Friday.",
+    ["sp-blue-darkflag.html", "SubPrime-newsletter.pdf", "Auto Lending Today",
+     "Formerly SubPrime News Update. Auto Lending green, white wordmark with TODAY in orange. Monday, Wednesday and Friday.",
      "2.2 MB", "html", "pdf/SubPrime-newsletter.pdf"],
     ["ar-canada.html", "AR-Canada-newsletter.pdf", "Auto Remarketing Canada",
      "Weekly. Two stories, then Editor’s Picks and Latest Podcasts. Five ad units.",
      "2.4 MB", "html", "pdf/AR-Canada-newsletter.pdf"],
+  ]],
+  ["Folded into Auto Lending Today", [
     ["bhph-report.html", "BHPH-Report-newsletter.pdf", "BHPH Report News",
-     "Tuesdays and Thursdays. Four stories, then Editor’s Picks and Latest Podcasts. Five ad units.",
+     "Folded into Auto Lending Today under the new brand; kept for reference. Tuesdays and Thursdays. Four stories, then Editor’s Picks and Latest Podcasts. Five ad units.",
      "2.5 MB", "html", "pdf/BHPH-Report-newsletter.pdf"],
     ["auto-fin-journal.html", "Auto-Fin-Journal-newsletter.pdf", "Auto Fin Journal",
-     "Mondays and Wednesdays. Four stories, then Editor’s Picks and Latest Podcasts. Five ad units.",
+     "Folded into Auto Lending Today under the new brand; kept for reference. Mondays and Wednesdays. Four stories, then Editor’s Picks and Latest Podcasts. Five ad units.",
      "2.4 MB", "html", "pdf/Auto-Fin-Journal-newsletter.pdf"],
   ]],
-  // kept for comparison: these two are the files exactly as they were on the
-  // site before the masthead changed, pulled from the repo rather than rebuilt
-  ["Previous masthead — for comparison", [
-    ["theme-blue-darkflag-before.html", "AR-Today-AM-previous.pdf",
-     "AR Today AM — previous masthead",
-     "The original masthead: horizontal wordmark on the left, Today on the far right edge.",
-     "3.5 MB", "html", "pdf-previous/AR-Today-AM-previous.pdf"],
-    ["ar-today-pm-before.html", "AR-Today-PM-previous.pdf",
-     "AR Today PM — previous masthead",
-     "Same, for the afternoon edition.", "2.7 MB", "html", "pdf-previous/AR-Today-PM-previous.pdf"],
+  // the three editions as they were before Beth Harris's Nov. 30 brand
+  ["Before the new brand — for comparison", [
+    ["pdf-previous/AR-Today-AM-before-brand.pdf", "AR-Today-AM-before-brand.pdf",
+     "AR Today AM — before the new brand",
+     "The previous blue and Oswald Today masthead.", "3.6 MB"],
+    ["pdf-previous/AR-Today-PM-before-brand.pdf", "AR-Today-PM-before-brand.pdf",
+     "AR Today PM — before the new brand",
+     "Same, for the afternoon edition.", "2.7 MB"],
+    ["pdf-previous/SubPrime-before-brand.pdf", "SubPrime-before-brand.pdf",
+     "SubPrime News Update — before the new brand",
+     "The SubPrime edition before it became Auto Lending Today.", "2.2 MB"],
   ]],
   ["Rate sheet", [
     ["pdf/CMG-Newsletter-Rate-Sheet.pdf", "CMG-Newsletter-Rate-Sheet.pdf",
@@ -165,7 +168,7 @@ const GROUPS = [
   ["For the developer — source HTML", [
     ["files/cmg-newsletter-kit.zip", "cmg-newsletter-kit.zip",
      "Developer kit for Claude",
-     "Everything below plus the build tools, a Claude skill, design rules, ad specs and lessons learned. Unzip and open in Claude Code.", "6.0 MB", "file"],
+     "Everything below plus the build tools, a Claude skill, design rules, ad specs and lessons learned. Unzip and open in Claude Code.", "7.2 MB", "file"],
     ["files/wordpress-builder-notes.md", "wordpress-builder-notes.md",
      "WordPress builder notes",
      "How an optional builder would work: copy entry, ad toggles, stored composed emails, and sending left open. Notes only; nothing is built.", "", "file"],
@@ -176,8 +179,8 @@ const GROUPS = [
      "AR Today PM — sample HTML",
      "The afternoon edition as rendered above.", "", "file"],
     ["files/SubPrime-sample.html", "SubPrime-sample.html",
-     "SubPrime — sample HTML",
-     "The SubPrime edition as rendered above.", "", "file"],
+     "Auto Lending Today — sample HTML",
+     "The Auto Lending Today edition as rendered above (file name kept from SubPrime).", "", "file"],
     ["files/AR-Today-AM-template.html", "AR-Today-AM-template.html",
      "AR Today AM — builder template",
      "Same markup, no copy: Mustache merge fields throughout, and every ad position disappears when it is unsold.", "", "file"],
@@ -185,7 +188,7 @@ const GROUPS = [
      "AR Today PM — builder template",
      "Six ad positions, plus Earlier Today, Editor’s Picks and Latest Podcasts as repeating lists.", "", "file"],
     ["files/SubPrime-template.html", "SubPrime-template.html",
-     "SubPrime — builder template",
+     "Auto Lending Today — builder template",
      "Six ad positions. Same field names as AR Today.", "", "file"],
     ["files/README-templates.md", "README-templates.md",
      "Template integration notes",

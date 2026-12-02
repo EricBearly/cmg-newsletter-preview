@@ -6,7 +6,7 @@ the approved samples, so anything that renders in the sample renders here.
 
 - `AR-Today-AM-template.html`
 - `AR-Today-PM-template.html`
-- `SubPrime-template.html`
+- `SubPrime-template.html` — Auto Lending Today (formerly SubPrime News Update; the file name is kept so links still work)
 
 ## Syntax
 
@@ -62,9 +62,9 @@ file too.
 mobile image is not written at all, and the desktop file shows at every width,
 scaled to fit. Nothing breaks if an advertiser supplies only one file.
 
-Which slots exist differs per title — AM has 1–7, PM and SubPrime have 1–6.
+Which slots exist differs per title — AM has 1–7, PM and Auto Lending Today have 1–6.
 Each block's HTML comment names its own slot. The numbers are field names, not
-reading order: in SubPrime, banner `AD4` sits between `AD2` and `AD3`.
+reading order: in Auto Lending Today, banner `AD4` sits between `AD2` and `AD3`.
 
 Creative sizes are in the rate sheet; the short version is 1300×160 supplied
 for the desktop banner, 750×124 for mobile, and a 340×340 logo or image for
@@ -79,7 +79,7 @@ a text ad.
 | `LEAD_BODY` | a **list** of paragraphs, one row each |
 | `STORIES_1` `STORIES_2` `STORIES_3` | the runs of stories between the fixed ad positions |
 | `HAS_PICKS` + `PICKS` | Editor's Picks cards |
-| `HAS_HEADLINES` + `HEADLINES` | the More headlines list (AM, SubPrime) |
+| `HAS_HEADLINES` + `HEADLINES` | the More headlines list (AM, Auto Lending Today) |
 | `HAS_EARLIER` + `EARLIER`, `HAS_PODCASTS` + `PODCASTS` | PM only |
 | `PROMO` | the house promo: `url`, `logo`, `when`, `head`, `body` |
 | `ISSUE_DATE` | the date strip |
@@ -127,11 +127,11 @@ $data = [
 
 ## Before a send
 
-The AR Today masthead art is referenced as `logos/AR-lockup-white.png` plus
-`logos/today-orange.png` (AM) or `logos/today-pm-orange.png` (PM); SubPrime's is
-already a hosted URL. **Host those files on autoremarketing.com and point each
-`src` at its URL** — a relative path will not resolve in an inbox. "Today" is an
-image because Gmail and desktop Outlook will not load the Oswald web font.
+Each masthead is one image: `logos/AR-Today-masthead.png` (AM),
+`logos/AR-Today-PM-masthead.png` (PM) and `splogos/AL-Today-masthead.png`
+(Auto Lending Today). **Host those files on autoremarketing.com and point each
+`src` at its URL** — a relative path will not resolve in an inbox. The masthead
+is an image because Gmail and desktop Outlook will not load web fonts.
 The same goes for any image still pointing at a local path.
 
 Nothing in these templates assumes a particular sending platform. Open-tracking

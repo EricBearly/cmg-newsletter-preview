@@ -45,7 +45,7 @@ to cover them before the builder can.
 |---|---|---|---|
 | AR Today (AM) | Mon to Sat; Wednesday is Dealer Insights | 7 | Lead, 3 story runs, Editor's Picks, More Headlines, house promo |
 | AR Today PM | Mon to Fri | 6 | Lead, 2 to 4 stories, Earlier Today, Editor's Picks, Latest Podcasts, house promo |
-| SubPrime News Update | Mon, Wed, Fri | 6 | Lead, 2 story runs, Editor's Picks, More Headlines, house promo |
+| Auto Lending Today (was SubPrime News Update) | Mon, Wed, Fri | 6 | Lead, 2 story runs, Editor's Picks, More Headlines, house promo |
 | AR Canada | Weekly | 5 | Lead, stories, Editor's Picks, Latest Podcasts, house promo |
 | BHPH Report News | Tue, Thu | 5 | Lead, stories, Editor's Picks, Latest Podcasts, house promo |
 | Auto Fin Journal | Mon, Wed | 5 | Lead, stories, Editor's Picks, Latest Podcasts, house promo |
